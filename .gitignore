@@ -1,5 +1,5 @@
 # Specific file ko ignore karne ke liye
-Tester/Test2.txt
+#Tester/Test2.txt
 
 #Developer/Dev2.txt
 #Developer/Index.html
