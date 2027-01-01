@@ -1,0 +1,1 @@
+it is a merge conflig and in this i am using git merge 
